@@ -1,0 +1,10 @@
+C:\Users\xalid\source\repos\TwoCard\TwoCard\bin\Debug\TwoCard.exe.config
+C:\Users\xalid\source\repos\TwoCard\TwoCard\bin\Debug\TwoCard.exe
+C:\Users\xalid\source\repos\TwoCard\TwoCard\bin\Debug\TwoCard.pdb
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.csprojAssemblyReference.cache
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.Form1.resources
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.Properties.Resources.resources
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.csproj.GenerateResource.cache
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.csproj.CoreCompileInputs.cache
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.exe
+C:\Users\xalid\source\repos\TwoCard\TwoCard\obj\Debug\TwoCard.pdb
