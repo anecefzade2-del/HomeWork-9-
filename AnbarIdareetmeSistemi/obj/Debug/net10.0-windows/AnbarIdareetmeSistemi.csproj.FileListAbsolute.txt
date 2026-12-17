@@ -1,0 +1,17 @@
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.exe
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.deps.json
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.runtimeconfig.json
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.runtimeconfig.dev.json
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.dll
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\bin\Debug\net10.0-windows\AnbarIdareetmeSistemi.pdb
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.AssemblyInfoInputs.cache
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.AssemblyInfo.cs
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.csproj.CoreCompileInputs.cache
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.sourcelink.json
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.dll
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\refint\AnbarIdareetmeSistemi.dll
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.pdb
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIdareetmeSistemi.genruntimeconfig.cache
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\ref\AnbarIdareetmeSistemi.dll
+C:\Users\rahim\OneDrive\Documents\Default Project\AnbarIdareetmeSistemi\obj\Debug\net10.0-windows\AnbarIda.C7F99F8E.Up2Date
